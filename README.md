@@ -4,6 +4,15 @@
 
 霓虹屋顶上的像素跑酷 —— 起跳、二段跳、快速下落、滑铲，越过障碍一路向前。纯前端单文件实现，零依赖零构建。
 
+## 预览
+
+![游戏画面预览](docs/preview.gif)
+
+| 开始界面 | 游玩画面 |
+| --- | --- |
+| ![画面](docs/screenshot-1.webp) | ![画面](docs/screenshot-2.webp) |
+
+
 ## 怎么运行
 
 双击 `index.html`，用 Edge / Chrome 打开即可。

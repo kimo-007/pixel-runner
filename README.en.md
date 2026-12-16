@@ -4,6 +4,15 @@
 
 A pixel-art runner across neon rooftops — jump, double jump, dive and slide your way past obstacles. Pure front-end, single file, no dependencies, no build step.
 
+## Preview
+
+![游戏画面预览](docs/preview.gif)
+
+| Start screen | Gameplay |
+| --- | --- |
+| ![画面](docs/screenshot-1.webp) | ![画面](docs/screenshot-2.webp) |
+
+
 ## How to Run
 
 Double-click `index.html` and open it in Edge or Chrome.
